@@ -1,0 +1,16 @@
+.devin-plugin/plugin.json
+  h_87a6a156cb4eb3 227
+plugins/taste-engine/.devin-plugin/plugin.json
+  h_87a6a156cb4eb3 2-6,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6019f6df4999ead76fbef9414f7a0664c83528b2",
+  "prompts": {},
+  "humans": {
+    "h_87a6a156cb4eb3": {
+      "author": "Tobias Pucci Romero <tobiaspucci@gmail.com>"
+    }
+  }
+}
